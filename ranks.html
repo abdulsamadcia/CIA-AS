@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قائمة الرتب - قطاع CIA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <button class="nav-btn" onclick="goHome()">🏠 الرئيسية</button>
+        <button class="nav-btn" onclick="goToRanks()">📊 قائمة الرتب</button>
+        <button class="nav-btn" onclick="goToSecret()">🔒 الصندوق السري</button>
+        <button class="nav-btn" onclick="goDashboard()">⚙️ لوحة التحكم</button>
+    </div>
+
+    <div class="container">
+        <h1>📊 قائمة الرتب والأعضاء</h1>
+        
+        <div id="ranksList" class="ranks-container">
+            <!-- سيتم ملء القائمة من JavaScript -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

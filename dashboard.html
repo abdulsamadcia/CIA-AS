@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم - قطاع CIA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-bg">
+    <div class="dashboard-container">
+        <div class="dashboard-box">
+            <h1>🔐 لوحة التحكم</h1>
+            <p>أدخل رمز الدخول للوصول إلى لوحة التحكم...</p>
+            
+            <input type="password" id="dashboardCode" placeholder="أدخل الرمز" class="password-input">
+            <button onclick="checkDashboardCode()" class="btn-primary">دخول</button>
+            <button onclick="goHome()" class="btn-secondary">العودة</button>
+            
+            <div id="dashboardContent" class="dashboard-content" style="display:none;">
+                <h2>⚙️ لوحة التحكم الرئيسية</h2>
+                
+                <div class="dashboard-section">
+                    <h3>👥 إدارة الأعضاء والرتب</h3>
+                    <div id="membersList" class="members-list">
+                        <!-- سيتم ملء قائمة الأعضاء هنا -->
+                    </div>
+                </div>
+
+                <div class="dashboard-section">
+                    <h3>➕ إضافة عضو جديد</h3>
+                    <input type="text" id="newMemberName" placeholder="اسم العضو" class="input-field">
+                    <select id="rankSelect" class="input-field">
+                        <option value="">اختر الرتبة</option>
+                        <option value="DIRECTOR OF CIA">DIRECTOR OF CIA</option>
+                        <option value="DEPUTY DIRECTOR OF CIA">DEPUTY DIRECTOR OF CIA</option>
+                        <option value="DIRECTOR OF OPERATIONS">DIRECTOR OF OPERATIONS</option>
+                        <option value="DEPUTY DIRECTOR OF OPERATIONS">DEPUTY DIRECTOR OF OPERATIONS</option>
+                        <option value="General">General</option>
+                        <option value="Major General">Major General</option>
+                        <option value="Major">Major</option>
+                        <option value="Captain">Captain</option>
+                        <option value="First Lieutenant">First Lieutenant</option>
+                        <option value="Lieutenant">Lieutenant</option>
+                        <option value="Stagg Sergeant">Stagg Sergeant</option>
+                        <option value="First Sergeant">First Sergeant</option>
+                        <option value="Sergeant">Sergeant</option>
+                        <option value="Special Agent">Special Agent</option>
+                        <option value="Agent 3">Agent 3</option>
+                        <option value="Agent 2">Agent 2</option>
+                        <option value="Agent 1">Agent 1</option>
+                        <option value="Agent">Agent</option>
+                        <option value="Trainee">Trainee</option>
+                    </select>
+                    <button onclick="addMember()" class="btn-primary">إضافة العضو</button>
+                </div>
+
+                <div class="dashboard-section">
+                    <h3>📋 الطلبات المعلقة</h3>
+                    <div id="submissionsList" class="submissions-list">
+                        <!-- سيتم ملء قائمة الطلبات هنا -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
